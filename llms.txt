@@ -46,11 +46,14 @@ Posicionamento orgânico sustentável no Google e outros buscadores.
 - Link building e construção de autoridade externa
 
 ### Inteligência Artificial e Automação
-Implementação de IA generativa e automação para acelerar processos comerciais.
-- Chatbots de atendimento 24/7 no WhatsApp (IA generativa)
-- Automação de funis: qualificação, nutrição e encaminhamento de leads
-- Integração com CRM (Evo CRM, Hermes Agent)
-- Agentes de IA para prospecção e atendimento personalizado
+Agentes de IA autônomos e multiatendimento WhatsApp com CRM integrado para acelerar processos comerciais.
+- Agentes de IA autônomos: SDR de qualificação, atendimento/suporte, backoffice e Hermes Agent (engenharia e operação)
+- Multiatendimento WhatsApp: vários atendentes no mesmo número, filas por setor e atendimento humanizado com transferência para humano
+- Integração WhatsApp CRM (HubSpot, RD Station CRM, Kommo, Evo CRM e outros CRMs com API)
+- CRM com automação de propostas comerciais e follow-up automático
+- Serviços de RevOps para integrar CRM, marketing, vendas e automação
+- RAG corporativo, automação de processos com n8n e conformidade LGPD
+- API oficial do WhatsApp (WhatsApp Business Platform) como padrão
 
 ### Hospedagem Gerenciada por Webmaster
 Hospedagem profissional com suporte técnico humano dedicado.
@@ -72,7 +75,7 @@ Personalização, desenvolvimento e suporte para plataformas de ensino Moodle.
 - **Foco em ROI:** Não trabalhamos com métricas de vaidade. Entregamos leads no CRM e dinheiro no caixa.
 - **Full-service:** Estratégia, criação, execução, rastreamento e otimização em uma única equipe.
 - **Sem fidelidade forçada:** Contratos mensais, canceláveis com 30 dias de aviso prévio.
-- **Atendimento humano:** Sem robôs ou chatbots — equipe técnica real no WhatsApp.
+- **Atendimento humano:** O suporte da própria Anauê é feito por especialistas reais no WhatsApp, sem URA nem menus automáticos.
 - **Rastreamento avançado:** API de Conversões Meta (CAPI), Google Tag Manager, GA4 e CRM integrados.
 - **Tecnologia de ponta:** Meta Business Suite, Google Ads, GA4, Evo CRM, Hermes Agent, Adobe Suite.
 
@@ -92,7 +95,7 @@ Empresas locais em Fortaleza e negócios de todo o Brasil que buscam crescimento
 - [Marketing Digital](https://anauedesign.com.br/marketing-digital.html) — Inbound, Outbound, Meta Ads, Google Ads
 - [Criação de Sites](https://anauedesign.com.br/criacao-de-sites.html) — Sites profissionais e PWA
 - [SEO](https://anauedesign.com.br/seo.html) — Posicionamento orgânico no Google
-- [IA / Automação](https://anauedesign.com.br/inteligencia-artificial.html) — Chatbots e automações com IA
+- [IA / Automação](https://anauedesign.com.br/inteligencia-artificial.html) — Agentes de IA autônomos e CRM integrado ao WhatsApp (multiatendimento, propostas automáticas, RevOps)
 - [Hospedagem](https://anauedesign.com.br/hospedagem.html) — Hospedagem gerenciada NVMe
 - [Customização Moodle](https://anauedesign.com.br/customizacao-moodle.html) — Plataformas de ensino
 - [Quem Somos](https://anauedesign.com.br/quem-somos.html) — História e equipe

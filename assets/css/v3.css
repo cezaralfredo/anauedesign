@@ -2519,3 +2519,87 @@ button {
   flex-wrap: wrap;
   gap: 1rem;
 }
+
+
+/* ===== Utilitários de conteúdo (links no texto, espaçamento entre blocos) ===== */
+.info-card p a,
+.geo-box p a,
+.diag-info p a,
+.faq-item__body a {
+  color: var(--brand-blue);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.info-card p a:hover,
+.geo-box p a:hover,
+.diag-info p a:hover,
+.faq-item__body a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.block-gap {
+  margin-top: clamp(2.75rem, 5vw, 3.75rem);
+}
+
+.geo-box--end {
+  margin: clamp(2.5rem, 4vw, 3rem) 0 0;
+}
+
+/* Cards compactos dentro do diag-box (ex.: tipos de agentes de IA) */
+.diag-box .cards-2 {
+  gap: 1rem;
+}
+
+.diag-box .info-card {
+  padding: 1.4rem;
+}
+
+.diag-box .info-card h3 {
+  font-size: 1.05rem;
+}
+
+/* Tabela comparativa responsiva em telas pequenas (sem corte horizontal) */
+@media (max-width: 640px) {
+  .compare {
+    overflow-x: visible;
+  }
+
+  .compare__table,
+  .compare__table thead,
+  .compare__table tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .compare__table tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .compare__table thead th:first-child {
+    display: none;
+  }
+
+  .compare__table tbody td:first-child {
+    grid-column: 1 / -1;
+    padding: 0.9rem 1rem 0.45rem;
+    border-bottom: none;
+    background: rgba(255, 255, 255, 0.03);
+    font-size: 0.85rem;
+  }
+
+  .compare__table th,
+  .compare__table td {
+    padding: 0.75rem 0.9rem;
+    font-size: 0.84rem;
+    line-height: 1.45;
+    overflow-wrap: break-word;
+  }
+
+  .compare__table tbody tr:last-child td:first-child {
+    border-bottom: none;
+  }
+}
