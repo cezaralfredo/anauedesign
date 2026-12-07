@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Provedor Mediano Já Nasce Lento: TTFB, Uptime e o Teto do SEO | Blog Anauê Design</title>
+  <meta name="description" content="Descubra por que o provedor mediano já nasce fora do padrão do Google e como TTFB, cache de borda e mitigação DDoS definem SEO, uptime e conversão.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#1E3A8A">
+  <link rel="canonical" href="https://anauedesign.com.br/blog/provedor-mediano-ttfb-uptime-teto-seo.html">
+  <link rel="ai-content-declaration" href="/llms.txt" type="text/plain">
+  <meta property="og:title" content="Provedor Mediano Já Nasce Lento: TTFB, Uptime e o Teto do SEO | Blog Anauê Design">
+  <meta property="og:description" content="Descubra por que o provedor mediano já nasce fora do padrão do Google e como TTFB, cache de borda e mitigação DDoS definem SEO, uptime e conversão.">
+  <meta property="og:image" content="https://anauedesign.com.br/assets/images/blog/provedor-mediano-ttfb-uptime-teto-seo.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:alt" content="Corredor arquitetônico de data center com luz dramática, piso escuro e linha verde conduzindo ao fundo iluminado">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://anauedesign.com.br/blog/provedor-mediano-ttfb-uptime-teto-seo.html">
+  <meta property="article:published_time" content="2026-12-07T08:00:00-03:00">
+  <meta property="article:modified_time" content="2026-12-07T08:00:00-03:00">
+  <meta property="article:section" content="Hospedagem Gerenciada &amp; Webmaster">
+  <meta property="article:author" content="https://anauedesign.com.br/quem-somos.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Provedor Mediano Já Nasce Lento: TTFB, Uptime e o Teto do SEO | Blog Anauê Design">
+  <meta name="twitter:description" content="Descubra por que o provedor mediano já nasce fora do padrão do Google e como TTFB, cache de borda e mitigação DDoS definem SEO, uptime e conversão.">
+  <meta name="twitter:image" content="https://anauedesign.com.br/assets/images/blog/provedor-mediano-ttfb-uptime-teto-seo.webp">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/images/icons/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon-180x180.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/v3.css?v=3">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://anauedesign.com.br/blog/provedor-mediano-ttfb-uptime-teto-seo.html#article",
+    "headline": "Provedor Mediano Já Nasce Lento: TTFB, Uptime e o Teto do SEO",
+    "description": "Descubra por que o provedor mediano já nasce fora do padrão do Google e como TTFB, cache de borda e mitigação DDoS definem SEO, uptime e conversão.",
+    "datePublished": "2026-12-07T08:00:00-03:00",
+    "dateModified": "2026-12-07T08:00:00-03:00",
+    "mainEntityOfPage": "https://anauedesign.com.br/blog/provedor-mediano-ttfb-uptime-teto-seo.html",
+    "image": "https://anauedesign.com.br/assets/images/blog/provedor-mediano-ttfb-uptime-teto-seo.webp",
+    "author": {
+      "@type": "Organization",
+      "name": "Redação Anauê Design",
+      "url": "https://anauedesign.com.br/quem-somos.html"
+    },
+    "publisher": {
+      "@type": "LocalBusiness",
+      "@id": "https://anauedesign.com.br/#business",
+      "name": "Anauê Design",
+      "url": "https://anauedesign.com.br/",
+      "telephone": "+5585996277707",
+      "email": "contato@anauedesign.com.br",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://anauedesign.com.br/assets/images/logo-anaue-design-marketing-ia-negativo.png"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://anauedesign.com.br/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://anauedesign.com.br/blog.html" },
+      { "@type": "ListItem", "position": 3, "name": "Provedor Mediano Já Nasce Lento: TTFB, Uptime e o Teto do SEO", "item": "https://anauedesign.com.br/blog/provedor-mediano-ttfb-uptime-teto-seo.html" }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "TTFB é fator de ranqueamento no Google?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O TTFB não é uma Core Web Vital nem um fator de ranqueamento direto. Ele é um diagnóstico que antecede o FCP e o LCP: um servidor lento cria um piso que nenhuma otimização de front-end consegue recuperar. O Google avalia as Core Web Vitals no p75 dos usuários reais, e o TTFB \"bom\" é de até 800 ms."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "HTTP/3 melhora o SEO do meu site?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "HTTP/3 pode ajudar em redes com perda de pacotes e conexões instáveis, mas não é garantia de velocidade. Em um estudo com 951 provedores, o anúncio de HTTP/3 não teve associação estatisticamente significativa com o TTFB medido. O ganho real vem de processamento de servidor eficiente, cache de página inteira e distribuição por CDN."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "99,9% de uptime é suficiente para uma empresa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Depende da criticidade da operação. 99,9% permite até 8 horas e 45 minutos de queda por ano; 99,99% reduz esse limite a cerca de 52,6 minutos. Para operações transacionais, e-commerce e atendimento crítico, 99,99% ou mais é o mínimo prudente. Além do contrato, é preciso verificar o histórico real de incidentes e a capacidade de mitigação automática."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hospedagem compartilhada serve para um site corporativo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pode atender sites institucionais de baixo tráfego, mas introduz vizinhos barulhentos, limites de IOPS e menos controle sobre cache e segurança. Para geração de leads, e-commerce ou picos de campanha, a hospedagem gerenciada com NVMe isolado, recursos dedicados e mitigação DDoS always-on é a escolha mais segura."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="/" aria-label="Anauê Design — Início">
+        <img src="/assets/images/logo-anaue.webp" alt="Anauê Design" width="131" height="45">
+      </a>
+      <nav class="header__nav" aria-label="Navegação principal">
+        <div class="nav-dropdown">
+          <button class="nav-dropdown__trigger" type="button" aria-expanded="false">
+            Soluções
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a class="nav-dropdown__item" href="/criacao-de-sites.html"><strong>Sites &amp; PWAs de Alta Conversão</strong><span>Performance 99+ no PageSpeed e UX sob medida</span></a>
+            <a class="nav-dropdown__item" href="/inteligencia-artificial.html"><strong>IA &amp; Automação no WhatsApp</strong><span>Agentes humanizados 24/7 integrados ao CRM</span></a>
+            <a class="nav-dropdown__item" href="/marketing-digital.html"><strong>Marketing &amp; Tráfego Pago</strong><span>Inbound, Outbound e mídia orientada a ROI</span></a>
+            <a class="nav-dropdown__item" href="/seo.html"><strong>SEO Técnico &amp; GEO (Buscas por IA)</strong><span>Primeira página no Google e citações em IAs</span></a>
+            <a class="nav-dropdown__item" href="/customizacao-moodle.html"><strong>Plataformas EAD &amp; Moodle</strong><span>Temas exclusivos, plugins e checkout PIX</span></a>
+            <a class="nav-dropdown__item" href="/hospedagem.html"><strong>Hospedagem Gerenciada NVMe</strong><span>Infraestrutura isolada com suporte humano</span></a>
+          </div>
+        </div>
+        <a class="header__link" href="/#diagnostico">Diagnóstico</a>
+        <a class="header__link" href="/blog.html" style="color:var(--brand-blue);font-weight:700">Blog</a>
+        <a class="header__link" href="/quem-somos.html">Quem Somos</a>
+      </nav>
+      <div class="header__actions">
+        <span class="header__status"><span class="status-dot" aria-hidden="true"></span>Atendimento humano</span>
+        <a class="btn btn--primary" href="https://wa.me/5585996277707?text=Ol%C3%A1!%20Quero%20conversar%20sobre%20um%20projeto%20com%20a%20Anau%C3%AA%20Design" target="_blank" rel="noopener noreferrer nofollow">Conversar agora</a>
+        <button class="header__toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <header class="post-hero">
+      <div class="container post-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Início</a> <span>/</span> <a href="/blog.html">Blog</a> <span>/</span> <span aria-current="page">Hospedagem Gerenciada &amp; Webmaster</span>
+        </nav>
+        <span class="post-hero__tag">✦ Hospedagem Gerenciada &amp; Webmaster</span>
+        <h1 class="post-hero__title">Provedor Mediano Já Nasce Lento: TTFB, Uptime e o Teto do SEO</h1>
+        <p class="post-hero__sub">Descubra por que o provedor mediano já nasce fora do padrão do Google e como TTFB, cache de borda e mitigação DDoS definem SEO, uptime e conversão.</p>
+        <div class="post-hero__meta">
+          <span>📅 07 de Dezembro de 2026</span>
+          <span>⏱️ 10 min de leitura</span>
+          <span>✍️ Por Redação Anauê Design</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="post-wrap">
+      <div class="container">
+        <div class="post-cover">
+          <img src="/assets/images/blog/provedor-mediano-ttfb-uptime-teto-seo.webp" alt="Corredor arquitetônico de data center com luz dramática, piso escuro e linha verde conduzindo ao fundo iluminado" width="1200" height="675" loading="eager" fetchpriority="high">
+        </div>
+
+        <article class="post-body">
+          <p>Existe uma conta que quase nenhuma empresa faz antes de contratar um redesign: quanto tempo o servidor leva para entregar o primeiro byte. Se a resposta chega em 800 ms, o navegador já consumiu quase um terço do orçamento de 2,5 s do LCP — antes da primeira imagem.</p>
+
+          <p>A hospedagem, porém, continua sendo comprada como commodity: pelo preço ou pelo selo de "99,9% de uptime". Um levantamento independente com 951 provedores encontrou TTFB mediano de <strong>812,5 ms</strong> — o provedor mediano já nasce no limite do "bom". E <strong>96% dos ataques DDoS de rede duram menos de 10 minutos</strong>, tempo suficiente para derrubar um servidor comum antes de alguém abrir o alerta.</p>
+
+          <p>Este guia separa engenharia de marketing: onde os milissegundos são consumidos, por que HTTP/3 não conserta origem lenta e o que exigir de uma hospedagem gerenciada.</p>
+
+          <h2>1. O teto invisível: por que o servidor decide o que o front-end pode entregar</h2>
+          <p>O <strong>TTFB (Time to First Byte)</strong> mede o intervalo entre o pedido do navegador e o primeiro byte da resposta. Não é uma Core Web Vital, mas é a fundação de FCP, LCP e INP: nada é pintado antes de o servidor responder. Por isso, TTFB alto funciona como piso rígido — nenhuma técnica de front-end recupera o tempo que passou antes do primeiro byte.</p>
+
+          <p>O Google considera "bom" até <strong>800 ms</strong> no p75; entre 800 ms e 1,8 s é "precisa de melhoria"; acima disso, "ruim". A PageSpeed Matters analisou <strong>10,6 milhões de origens</strong> do Chrome UX Report (mobile, p75, maio de 2026): entre sites com TTFB bom, <strong>85,3% passavam no LCP</strong>; entre os ruins, apenas <strong>6,3%</strong>. Um gap de 13 vezes.</p>
+
+          <p>É quase um teto mecânico: se o servidor gasta 2,5 segundos, o LCP já estourou antes da primeira imagem. Comprimir fotos em um servidor lento rende pouco — o gargalo está antes do front-end.</p>
+
+          <div class="post-alert">
+            <strong>Como medir do jeito certo</strong>
+            Avalie o TTFB no <strong>p75 mobile</strong>, não na média. A média esconde a cauda de usuários em redes ruins e dispositivos lentos — o grupo que o Google usa nas CWV.
+          </div>
+
+          <h2>2. O raio-X do TTFB: onde os milissegundos realmente são consumidos</h2>
+          <p>O estudo independente <em>State of Web Hosting Performance 2026</em>, da Whspe, mediu 951 provedores em janeiro de 2026: mediana de <strong>812,5 ms</strong>, p95 de <strong>2.892,8 ms</strong> e cauda de vários segundos. O provedor mediano já começa acima do limite "bom".</p>
+
+          <p>A decomposição revela o gargalo:</p>
+
+          <table class="post-table">
+            <thead>
+              <tr>
+                <th>Fase do TTFB</th>
+                <th>Mediana</th>
+                <th>Participação</th>
+                <th>Causa provável</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Resolução DNS</strong></td>
+                <td>47 ms</td>
+                <td>11,8%</td>
+                <td>TTL curto ou resolvedor distante</td>
+              </tr>
+              <tr>
+                <td><strong>Conexão TCP</strong></td>
+                <td>80 ms</td>
+                <td>20,1%</td>
+                <td>Distância, perda de pacotes e keep-alive</td>
+              </tr>
+              <tr>
+                <td><strong>Handshake TLS</strong></td>
+                <td>88 ms</td>
+                <td>22,1%</td>
+                <td>TLS 1.2 legado e sessões não retomadas</td>
+              </tr>
+              <tr>
+                <td><strong>Processamento do servidor</strong></td>
+                <td><strong>184 ms</strong></td>
+                <td><strong>46,1%</strong></td>
+                <td>PHP/banco sem cache e disco lento</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p>O processamento responde por <strong>46,1% do TTFB</strong> — mais que DNS, TCP e TLS somados. O maior ganho está no processamento: NVMe isolado, cache de página inteira e opcache ajustado. Um plano compartilhado com disco lento transforma cada requisição em fila imprevisível.</p>
+
+          <p>Ressalva: o estudo usa um ponto de medição (Istambul) e não é revisado por pares. Os valores absolutos embutem distância de rede; o que se sustenta é a <strong>assimetria entre provedores</strong> e o peso do processamento.</p>
+
+          <div class="post-alert">
+            <strong>Regra prática</strong>
+            TTFB de 200 ms é meta de engenharia; 800 ms é o limite do "bom". Se o provedor entrega 812 ms, você começa no vermelho — e o front-end disputa um piso que não é seu.
+          </div>
+
+          <h2>3. O mito do HTTP/3: por que protocolo moderno não conserta origem lenta</h2>
+          <p>O HTTP/3 roda sobre QUIC, reduz perda de pacotes e encurta o handshake. No marketing, virou sinônimo de "site rápido". Os dados contam outra história.</p>
+
+          <p>No Q3 de 2026, o HTTP/3 transportou <strong>20,17% das requisições</strong> na Cloudflare Radar — queda de 2,81 p.p. ante 2025. O HTTP/2 ficou com 52,46% e o HTTP/1.x com 27,37%. Parte disso é composição de tráfego: bots chegaram a 35,49%, e clientes automatizados carregam bibliotecas antigas.</p>
+
+          <p><strong>Anunciar HTTP/3 não é entregar performance</strong>. Entre 951 provedores, 33,3% anunciavam via <code>Alt-Svc</code>; após correção de Holm, a associação com TTFB <strong>não foi significativa</strong>. Brotli e HSTS tiveram significância, mas efeito negligenciável (Cliff's δ 0,12-0,13).</p>
+
+          <p>Protocolo moderno é <strong>marcador de maturidade</strong>, não garantia de velocidade. HTTP/3 com processamento lento continua lento; HTTP/2 com cache de página inteira e origem rápida pode ser mais veloz.</p>
+
+          <div class="post-alert">
+            <strong>Peça prova, não selo</strong>
+            Peça <strong>TTFB p75</strong> da sua região, <strong>cache hit ratio</strong>, tempo de processamento e teste de carga com o seu tráfego. O selo "HTTP/3" não responde a nenhuma dessas perguntas.
+          </div>
+
+          <p>É a diferença entre <a href="/seo.html">SEO técnico</a> e marketing: o Google não ranqueia protocolos, ranqueia a experiência — e ela começa no primeiro byte.</p>
+
+          <h2>4. Uptime além do SLA: o que 96% dos ataques com menos de 10 minutos revelam</h2>
+          <p>Se a velocidade é o teto do SEO, a disponibilidade é o piso. No Q3 de 2026, a Cloudflare mitigou <strong>18,2 milhões de ataques DDoS de rede</strong> — alta de 208% ante 2025. São <strong>8.226 por hora</strong>, um a cada 0,44 s.</p>
+
+          <p>O detalhe que importa é o volume dos menores: <strong>96% duraram menos de 10 minutos</strong> e <strong>98% ficaram abaixo de 1 Gbps</strong>. Um ataque de 1 Gbps satura um servidor comum; 10 minutos é menos que a reação de um plantão. Quando o alerta chega, o ataque terminou — o prejuízo, não.</p>
+
+          <p>A ITIC ouviu 2.000 empresas: <strong>93% dizem que uma hora de downtime custa ao menos US$ 300 mil</strong>; 90% exigem 99,99%; 51% pedem cinco noves. Em tempo: 99,9% permite <strong>8h45</strong> de queda por ano; 99,99%, <strong>52,6 minutos</strong>; 99,999%, <strong>5,26 minutos</strong>.</p>
+
+          <div class="post-alert">
+            <strong>O SLA não é o uptime real</strong>
+            Contrato é intenção; histórico é evidência. Peça a status page, os incidentes dos últimos 12 meses e a política de crédito. Uptime real inclui mitigação automática, sem depender de plantão humano.
+          </div>
+
+          <p>Para quem vende ou processa pagamentos, disponibilidade é receita — não item de TI. O objetivo não é "ficar no ar", é não perder a transação, como na <a href="/hospedagem.html">hospedagem com mitigação always-on</a>.</p>
+
+          <h2>5. O que uma hospedagem gerenciada de verdade precisa entregar</h2>
+          <p>Com o mercado inflado, troque o selo por evidência — como no nosso <a href="/blog/hospedagem-gerenciada-ttfb-infraestrutura-webmaster.html">guia de hospedagem gerenciada</a>. Uma hospedagem madura entrega:</p>
+
+          <ul>
+            <li><strong>NVMe isolado:</strong> IOPS previsíveis e sem "vizinhos barulhentos".</li>
+            <li><strong>Cache de página inteira + CDN/edge:</strong> HTML na borda, não só imagens e estáticos.</li>
+            <li><strong>HTTP/2 ou HTTP/3, Brotli e TLS 1.3:</strong> ativos e negociados, com fallback.</li>
+            <li><strong>DDoS always-on:</strong> proteção L3/L4/L7 com absorção automática.</li>
+            <li><strong>Backup com restore testado:</strong> saber em quanto tempo ele volta.</li>
+            <li><strong>Observabilidade:</strong> RUM, testes sintéticos e alertas de TTFB por região e dispositivo.</li>
+            <li><strong>Suporte humano com acesso à infra:</strong> alguém que age no servidor, não só abre ticket.</li>
+            <li><strong>Migração assistida e SSL automatizado:</strong> implantação sem janela de risco.</li>
+          </ul>
+
+          <table class="post-table">
+            <thead>
+              <tr>
+                <th>Selo de marketing</th>
+                <th>Pergunta a fazer</th>
+                <th>Evidência que importa</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>"NVMe"</strong></td>
+                <td>O disco é isolado ou compartilhado?</td>
+                <td>IOPS e latência sob carga real</td>
+              </tr>
+              <tr>
+                <td><strong>"HTTP/3"</strong></td>
+                <td>Está ativo e efetivamente negociado?</td>
+                <td>Teste com <code>Alt-Svc</code> e TTFB p75</td>
+              </tr>
+              <tr>
+                <td><strong>"99,9% de uptime"</strong></td>
+                <td>Histórico dos últimos 12 meses?</td>
+                <td>Status page e relatório de incidentes</td>
+              </tr>
+              <tr>
+                <td><strong>"CDN global"</strong></td>
+                <td>Cacheia HTML ou só estáticos?</td>
+                <td>Cache hit ratio e tempo de purga</td>
+              </tr>
+              <tr>
+                <td><strong>"Backup diário"</strong></td>
+                <td>Último teste de restore?</td>
+                <td>RTO e RPO documentados</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="post-alert">
+            <strong>Teste antes de migrar</strong>
+            Rode um teste de carga com o seu tráfego e peça TTFB p75 antes de assinar. Se o provedor não mostra esses números, está vendendo no escuro — e você descobre o gargalo no pior momento.
+          </div>
+
+          <h2>6. O custo de escolher errado: SEO, conversão e receita</h2>
+          <p>As Core Web Vitals são sinal de qualidade e afetam o abandono: uma página lenta perde o usuário antes do CTA. Em mídia paga, o clique já foi pago — e o visitante pode sair antes de converter.</p>
+
+          <p>A PageSpeed Matters analisou ~11 milhões de origens do CrUX (mobile, junho de 2026): Pantheon (61,2%), WP Engine (55,5%), AWS (40,3%) e Bluehost (30,4%) de aprovação nas três CWV. É associação observacional, não causalidade, mas mostra que infraestrutura caminha com a experiência.</p>
+
+          <p>Cenário ilustrativo: TTFB de 750 ms e LCP de 2,9 s. Com NVMe gerenciado, cache de página inteira e edge, o TTFB cai para 180 ms. Se o restante do LCP consome 2,15 s, o novo LCP fica em 2,33 s — abaixo de 2,5 s. Se o front-end consome 3 s, a melhora não aparece: hospedagem é <strong>condição necessária, não suficiente</strong>. O trabalho é conjunto, como em <a href="/criacao-de-sites.html">engenharia web</a> e <a href="/marketing-digital.html">mídia</a>.</p>
+
+          <p>A pergunta certa não é "qual é a mais barata?", e sim "qual é o custo total de uma origem lenta e instável?". O barato que entrega 800 ms, cai em picos e não absorve um ataque curto cobra a diferença em leads e verba perdidos.</p>
+
+          <h2>7. O que fazer nesta semana</h2>
+          <p>Para sair do diagnóstico, comece por um baseline honesto:</p>
+          <ol>
+            <li><strong>Meça o TTFB p75 mobile</strong> nos últimos 28 dias no Search Console e no CrUX.</li>
+            <li><strong>Compare com 800 ms</strong> e identifique o gargalo: processamento, TLS ou distância.</li>
+            <li><strong>Verifique o cache:</strong> o HTML é servido da borda ou chega ao servidor?</li>
+            <li><strong>Audite a resiliência:</strong> existe mitigação DDoS always-on? Quando foi o último teste de restore?</li>
+            <li><strong>Peça evidência:</strong> TTFB p75, cache hit ratio, incidentes e suporte com acesso à infra.</li>
+          </ol>
+
+          <p>Na <a href="/quem-somos.html">Anauê Design</a>, hospedagem é parte da engenharia de crescimento — não linha de custo isolada. Se o site precisa sustentar SEO, mídia paga e conversão, o primeiro passo é medir o que acontece hoje.</p>
+
+          <section class="post-faq">
+            <h2>Perguntas Frequentes sobre TTFB, Uptime e Hospedagem (FAQ)</h2>
+            <div class="post-faq__item">
+              <h3>TTFB é fator de ranqueamento no Google?</h3>
+              <p>O TTFB não é uma Core Web Vital nem um fator de ranqueamento direto. Ele é um diagnóstico que antecede o FCP e o LCP: um servidor lento cria um piso que nenhuma otimização de front-end consegue recuperar. O Google avalia as Core Web Vitals no p75 dos usuários reais, e o TTFB "bom" é de até 800 ms.</p>
+            </div>
+            <div class="post-faq__item">
+              <h3>HTTP/3 melhora o SEO do meu site?</h3>
+              <p>HTTP/3 pode ajudar em redes com perda de pacotes e conexões instáveis, mas não é garantia de velocidade. Em um estudo com 951 provedores, o anúncio de HTTP/3 não teve associação estatisticamente significativa com o TTFB medido. O ganho real vem de processamento de servidor eficiente, cache de página inteira e distribuição por CDN.</p>
+            </div>
+            <div class="post-faq__item">
+              <h3>99,9% de uptime é suficiente para uma empresa?</h3>
+              <p>Depende da criticidade da operação. 99,9% permite até 8 horas e 45 minutos de queda por ano; 99,99% reduz esse limite a cerca de 52,6 minutos. Para operações transacionais, e-commerce e atendimento crítico, 99,99% ou mais é o mínimo prudente. Além do contrato, é preciso verificar o histórico real de incidentes e a capacidade de mitigação automática.</p>
+            </div>
+            <div class="post-faq__item">
+              <h3>Hospedagem compartilhada serve para um site corporativo?</h3>
+              <p>Pode atender sites institucionais de baixo tráfego, mas introduz vizinhos barulhentos, limites de IOPS e menos controle sobre cache e segurança. Para geração de leads, e-commerce ou picos de campanha, a hospedagem gerenciada com NVMe isolado, recursos dedicados e mitigação DDoS always-on é a escolha mais segura.</p>
+            </div>
+          </section>
+
+          <h2>Fontes e metodologia</h2>
+          <p>Números de fontes públicas, checados na data de publicação. Onde a medição é observacional, o texto explicita a limitação:</p>
+          <ul>
+            <li><a href="https://web.dev/articles/optimize-ttfb" target="_blank" rel="noopener noreferrer">web.dev — Optimize TTFB</a>: limites de 800 ms (bom) e 1,8 s (ruim).</li>
+            <li><a href="https://www.pagespeedmatters.com/resources/data-studies/ttfb-benchmark" target="_blank" rel="noopener noreferrer">PageSpeed Matters — TTFB Benchmark 2026</a>: 10,6 milhões de origens CrUX, mobile p75.</li>
+            <li><a href="https://www.whspe.com/research/state-of-web-hosting-performance-2026" target="_blank" rel="noopener noreferrer">Whspe — State of Web Hosting Performance 2026</a>: 951 provedores, estudo independente não revisado por pares.</li>
+            <li><a href="https://radar.cloudflare.com/adoption-and-usage" target="_blank" rel="noopener noreferrer">Cloudflare Radar — Adoption &amp; Usage</a>: HTTP/3 em 20,17% das requisições no Q3 2026.</li>
+            <li><a href="https://blog.cloudflare.com/ddos-threat-report-2026-q3/" target="_blank" rel="noopener noreferrer">Cloudflare — DDoS Threat Report 2026 Q3</a>: 18,2 milhões de ataques, 96% com menos de 10 minutos.</li>
+            <li><a href="https://www.lenovo.com/content/dam/lenovo/dcg/global/en/products/servers/itic-2025-global-server-hardware-reliability-survey-results.pdf" target="_blank" rel="noopener noreferrer">ITIC 2025 — Server Hardware Reliability</a>: custo de indisponibilidade e exigências de uptime.</li>
+            <li><a href="https://www.pagespeedmatters.com/resources/statistics/hosting-and-servers" target="_blank" rel="noopener noreferrer">PageSpeed Matters — Web Hosting Performance Statistics 2026</a>: taxa de aprovação em CWV por provedor.</li>
+          </ul>
+
+          <div class="post-cta">
+            <h3>Quer saber se a sua hospedagem está limitando o SEO e as vendas?</h3>
+            <p>Nossa equipe analisa TTFB, cache, Core Web Vitals e resiliência da sua infraestrutura — e mostra o que trocar, ajustar ou manter.</p>
+            <a class="btn-cta" href="https://wa.me/5585996277707?text=Ol%C3%A1!%20Li%20o%20artigo%20sobre%20TTFB%20e%20uptime%20e%20quero%20um%20diagn%C3%B3stico%20da%20minha%20hospedagem." target="_blank" rel="noopener noreferrer nofollow">
+              <span>Falar com um Especialista no WhatsApp</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <div class="post-back">
+          <a class="btn btn--outline" href="/blog.html">← Voltar para todos os artigos</a>
+          <a class="btn btn--primary" href="/#diagnostico">Fazer diagnóstico rápido</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="/assets/images/logo-anaue-design-marketing-ia-negativo.png" alt="Anauê Design" width="131" height="45">
+          <p>Agência de marketing digital, engenharia web, inteligência artificial, SEO/GEO e hospedagem gerenciada em Fortaleza — atendimento Brasil e exterior.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Soluções</h4>
+          <a href="/criacao-de-sites.html">Criação de Sites &amp; PWA</a>
+          <a href="/inteligencia-artificial.html">IA &amp; Automação</a>
+          <a href="/marketing-digital.html">Marketing &amp; Tráfego</a>
+          <a href="/seo.html">SEO &amp; GEO</a>
+          <a href="/customizacao-moodle.html">Customização Moodle</a>
+          <a href="/hospedagem.html">Hospedagem Gerenciada</a>
+        </div>
+        <div class="footer__col">
+          <h4>Institucional</h4>
+          <a href="/quem-somos.html">Quem Somos</a>
+          <a href="/blog.html">Blog Editorial</a>
+          <a href="/ria360/">RIA360</a>
+          <a href="/politica-de-privacidade.html">Política de Privacidade</a>
+        </div>
+        <div class="footer__col">
+          <h4>Contato direto</h4>
+          <a href="https://wa.me/5585996277707" target="_blank" rel="noopener noreferrer nofollow">+55 (85) 99627-7707</a>
+          <a href="mailto:contato@anauedesign.com.br">contato@anauedesign.com.br</a>
+          <span>Rua Sapiranga, Fortaleza - CE</span>
+          <span>Seg–Sex · 08h às 18h</span>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Anauê Design · CNPJ 42.185.093/0001-00</span>
+        <span>Feito com cuidado em Fortaleza</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="fab-wa" href="https://wa.me/5585996277707?text=Ol%C3%A1!%20Vim%20pelo%20blog%20da%20Anau%C3%AA%20Design" target="_blank" rel="noopener noreferrer nofollow" aria-label="Falar pelo WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.7-1.7-.9-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3 4.8 4.2 1.7.7 2.3.8 3.1.7.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5c1.5.8 3.2 1.2 5 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+  </a>
+
+  <script src="/assets/js/v3.js?v=2"></script>
+</body>
+</html>
