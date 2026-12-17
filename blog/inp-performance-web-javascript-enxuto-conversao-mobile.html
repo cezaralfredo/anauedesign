@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>INP e JavaScript Enxuto: Como Acelerar Sites e Conversões | Blog Anauê Design</title>
+  <meta name="description" content="Descubra como otimizar o INP abaixo de 200 ms, cortar o excesso de JavaScript no mobile e acelerar conversões com dados do CrUX, Web Almanac e NN/g.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#1E3A8A">
+  <link rel="canonical" href="https://anauedesign.com.br/blog/inp-performance-web-javascript-enxuto-conversao-mobile.html">
+  <link rel="ai-content-declaration" href="/llms.txt" type="text/plain">
+  <meta property="og:title" content="INP e JavaScript Enxuto: Como Acelerar Sites e Conversões | Blog Anauê Design">
+  <meta property="og:description" content="Descubra como otimizar o INP abaixo de 200 ms, cortar o excesso de JavaScript no mobile e acelerar conversões com dados do CrUX, Web Almanac e NN/g.">
+  <meta property="og:image" content="https://anauedesign.com.br/assets/images/blog/inp-performance-web-javascript-enxuto-conversao-mobile.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:alt" content="Ilustração editorial conceitual comparando arquitetura web sobrecarregada de código com entrega leve e aerodinâmica de alta velocidade">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://anauedesign.com.br/blog/inp-performance-web-javascript-enxuto-conversao-mobile.html">
+  <meta property="article:published_time" content="2026-12-17T08:20:00-03:00">
+  <meta property="article:modified_time" content="2026-12-17T08:20:00-03:00">
+  <meta property="article:section" content="Criação de Sites & PWAs">
+  <meta property="article:author" content="https://anauedesign.com.br/quem-somos.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="INP e JavaScript Enxuto: Como Acelerar Sites e Conversões">
+  <meta name="twitter:description" content="Por que sites pesados travam no celular e como otimizar o INP, scripts de terceiros e Service Workers para vender mais.">
+  <meta name="twitter:image" content="https://anauedesign.com.br/assets/images/blog/inp-performance-web-javascript-enxuto-conversao-mobile.webp">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/images/icons/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon-180x180.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/v3.css?v=2">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://anauedesign.com.br/blog/inp-performance-web-javascript-enxuto-conversao-mobile.html#article",
+    "headline": "INP e JavaScript Enxuto: Como Acelerar Sites e Conversões",
+    "description": "Descubra como otimizar o INP abaixo de 200 ms, cortar o excesso de JavaScript no mobile e acelerar conversões com dados do CrUX, Web Almanac e NN/g.",
+    "datePublished": "2026-12-17T08:20:00-03:00",
+    "dateModified": "2026-12-17T08:20:00-03:00",
+    "mainEntityOfPage": "https://anauedesign.com.br/blog/inp-performance-web-javascript-enxuto-conversao-mobile.html",
+    "image": "https://anauedesign.com.br/assets/images/blog/inp-performance-web-javascript-enxuto-conversao-mobile.webp",
+    "author": {
+      "@type": "Organization",
+      "name": "Redação Anauê Design",
+      "url": "https://anauedesign.com.br/quem-somos.html"
+    },
+    "publisher": {
+      "@type": "LocalBusiness",
+      "@id": "https://anauedesign.com.br/#business",
+      "name": "Anauê Design",
+      "url": "https://anauedesign.com.br/",
+      "telephone": "+5585996277707",
+      "email": "contato@anauedesign.com.br",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://anauedesign.com.br/assets/images/logo-anaue-design-marketing-ia-negativo.png"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://anauedesign.com.br/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://anauedesign.com.br/blog.html" },
+      { "@type": "ListItem", "position": 3, "name": "INP e JavaScript Enxuto: Como Acelerar Sites e Conversões", "item": "https://anauedesign.com.br/blog/inp-performance-web-javascript-enxuto-conversao-mobile.html" }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O que é INP (Interaction to Next Paint) e qual o valor ideal para o Google?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "INP (Interaction to Next Paint) é o Core Web Vital que substituiu o FID e mede a latência real entre a interação do usuário (clique, toque ou digitação) e a próxima resposta visual na tela durante toda a visita. Para o Google e o relatório CrUX, o limiar considerado bom é igual ou inferior a 200 milissegundos no percentil 75 dos acessos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Por que tantos sites rápidos no desktop travam quando abertos no celular?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Segundo o Web Almanac do HTTP Archive, a página mobile mediana carrega cerca de 2,56 MB de peso total e 632 KB de JavaScript comprimido, além de aproximadamente 21 scripts de terceiros. Como processadores de smartphones intermediários têm capacidade muito menor que notebooks, o navegador trava a thread principal executando scripts pesados."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Como melhorar o INP sem reconstruir todo o site do zero?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "É possível atacar os maiores gargalos removendo tags e scripts de rastreamento obsoletos, movendo disparos para Server-Side (GTM Server), aplicando carregamento sob demanda em componentes pesados e quebrando tarefas longas de JavaScript com a API scheduler.yield() e diagnóstico via Long Animation Frames (LoAF)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qual o papel dos Service Workers e da arquitetura PWA na velocidade percebida?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "De acordo com a documentação da MDN Web Docs e os limiares cognitivos do Nielsen Norman Group, manter o tempo de carregamento abaixo de 1 segundo preserva o fluxo de pensamento do usuário. Service Workers armazenam os recursos estruturais no dispositivo e entregam visitas recorrentes de forma quase instantânea, mesmo em redes móveis instáveis."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="/" aria-label="Anauê Design — Início">
+        <img src="/assets/images/logo-anaue.webp" alt="Anauê Design" width="131" height="45">
+      </a>
+      <nav class="header__nav" aria-label="Navegação principal">
+        <div class="nav-dropdown">
+          <button class="nav-dropdown__trigger" type="button" aria-expanded="false">
+            Soluções
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a class="nav-dropdown__item" href="/criacao-de-sites.html"><strong>Sites &amp; PWAs de Alta Conversão</strong><span>Performance 99+ no PageSpeed e UX sob medida</span></a>
+            <a class="nav-dropdown__item" href="/inteligencia-artificial.html"><strong>IA &amp; Automação no WhatsApp</strong><span>Agentes humanizados 24/7 integrados ao CRM</span></a>
+            <a class="nav-dropdown__item" href="/marketing-digital.html"><strong>Marketing &amp; Tráfego Pago</strong><span>Inbound, Outbound e mídia orientada a ROI</span></a>
+            <a class="nav-dropdown__item" href="/seo.html"><strong>SEO Técnico &amp; GEO (Buscas por IA)</strong><span>Primeira página no Google e citações em IAs</span></a>
+            <a class="nav-dropdown__item" href="/customizacao-moodle.html"><strong>Plataformas EAD &amp; Moodle</strong><span>Temas exclusivos, plugins e checkout PIX</span></a>
+            <a class="nav-dropdown__item" href="/hospedagem.html"><strong>Hospedagem Gerenciada NVMe</strong><span>Infraestrutura isolada com suporte humano</span></a>
+          </div>
+        </div>
+        <a class="header__link" href="/#diagnostico">Diagnóstico</a>
+        <a class="header__link" href="/blog.html" style="color:var(--brand-blue);font-weight:700">Blog</a>
+        <a class="header__link" href="/quem-somos.html">Quem Somos</a>
+      </nav>
+      <div class="header__actions">
+        <span class="header__status"><span class="status-dot" aria-hidden="true"></span>Atendimento humano</span>
+        <a class="btn btn--primary" href="https://wa.me/5585996277707?text=Ol%C3%A1!%20Quero%20conversar%20sobre%20um%20projeto%20com%20a%20Anau%C3%AA%20Design" target="_blank" rel="noopener noreferrer nofollow">Conversar agora</a>
+        <button class="header__toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <header class="post-hero">
+      <div class="container post-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Início</a> <span>/</span> <a href="/blog.html">Blog</a> <span>/</span> <span aria-current="page">Criação de Sites &amp; PWAs</span>
+        </nav>
+        <span class="post-hero__tag">✦ Criação de Sites &amp; PWAs</span>
+        <h1 class="post-hero__title">INP e JavaScript Enxuto: Como Acelerar Sites e Conversões</h1>
+        <p class="post-hero__sub">Entenda por que mais da metade da web falha no mobile segundo o relatório CrUX, como o excesso de scripts bloqueia o clique do cliente e como a engenharia enxuta devolve velocidade real.</p>
+        <div class="post-hero__meta">
+          <span>📅 17 de Dezembro de 2026</span>
+          <span>⏱️ 9 min de leitura</span>
+          <span>✍️ Por Redação Anauê Design</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="post-wrap">
+      <div class="container">
+        <div class="post-cover">
+          <img src="/assets/images/blog/inp-performance-web-javascript-enxuto-conversao-mobile.webp" alt="Ilustração editorial conceitual mostrando arquitetura web enxuta superando sistemas pesados de código" width="1200" height="675" loading="eager" fetchpriority="high">
+        </div>
+
+        <article class="post-body">
+          <p>Muitos empresários abrem o próprio site no computador do escritório, conectado à fibra óptica e com processador potente, e concluem que a página está "rápida o suficiente". No entanto, quando o mesmo endereço é acessado pelo smartphone de um comprador em rede 4G, <strong>o menu demora para abrir ao toque, o formulário engasga ao digitar e o botão de orçamento parece congelado por quase meio segundo</strong>.</p>
+
+          <p>Esse travamento silencioso tem nome e métrica oficial no Google: <strong>INP (Interaction to Next Paint)</strong>. Enquanto o antigo indicador (FID) olhava apenas para o primeiro clique, o INP avalia a agilidade de <em>todas</em> as interações durante a visita inteira. Em um mercado onde cada clique pago em <a href="/marketing-digital.html">tráfego pago</a> custa caro, entender a relação entre peso de JavaScript, responsividade no celular e conversão tornou-se requisito básico de engenharia web.</p>
+
+          <div class="post-alert">
+            <strong>Dados Reais de Campo · Chrome UX Report (CrUX) &amp; Web Almanac</strong>
+            Levantamentos do <strong>CrUX (Chrome User Experience Report)</strong> e do <strong>HTTP Archive (Web Almanac)</strong> revelam que apenas <strong>48% a 52,8% dos sites mobile</strong> passam simultaneamente nos três Core Web Vitals (contra até 67,8% no desktop). Embora cerca de 71,2% alcancem um INP bom (&le; 200 ms) no celular, quase <strong>9,4% das origens mobile permanecem na faixa ruim (&gt; 500 ms)</strong> — puxadas por páginas medianas que já pesam <strong>2,56 MB</strong> e carregam <strong>632 KB de JavaScript comprimido</strong> em média.
+          </div>
+
+          <h2>A Inflação Silenciosa da Web: Como Chegamos a 2,56 MB por Página</h2>
+          <p>Os dados históricos compilados pelo <strong>Web Almanac</strong> expõem uma tendência preocupante de obesidade digital. Há cerca de uma década, a página inicial mediana no celular pesava aproximadamente 845 KB. Hoje, esse número ultrapassa <strong>2,56 MB no mobile</strong> (e 2,86 MB no desktop) — um crescimento superior a <strong>200%</strong> em volume de transferência.</p>
+
+          <p>Embora imagens sem compressão continuem respondendo pela maior fatia em kilobytes (cerca de 911 KB na mediana mobile), o verdadeiro vilão do travamento interativo é outro: <strong>o excesso de JavaScript e a proliferação de scripts de terceiros</strong>. Um site típico carrega cerca de <strong>21 scripts externos</strong> (pixels redundantes, chats pesados, mapas de calor, fontes não otimizadas e bibliotecas completas importadas por construtores visuais) que disputam a única thread principal do navegador.</p>
+
+          <p>Quando a thread principal do smartphone está ocupada decodificando e executando megabytes de JavaScript descompactado, qualquer toque do usuário fica preso na fila. E, para o usuário final, site travado equivale a empresa desleixada.</p>
+
+          <h2>Os Limiares Cognitivos do Nielsen Norman Group: 100 ms vs. 1 Segundo</h2>
+          <p>Por que uma diferença de algumas centenas de milissegundos derruba a taxa de preenchimento de formulários e o retorno de campanhas? A resposta vem dos limiares clássicos de percepção humana consolidados pelo <strong>Nielsen Norman Group (NN/g)</strong> e referenciados na documentação técnica da <strong>MDN Web Docs</strong>:</p>
+
+          <ul>
+            <li><strong>0,1 segundo (100 ms):</strong> Limite para a sensação de <em>manipulação direta e instantânea</em>. Quando o botão reage dentro dessa janela, o cérebro sente que o sistema responde imediatamente ao comando da mão.</li>
+            <li><strong>1,0 segundo (1.000 ms):</strong> Limite para manter o <em>fluxo de pensamento contínuo</em>. Acima de 1 segundo, o usuário percebe a espera e começa a questionar se o clique funcionou.</li>
+            <li><strong>10 segundos:</strong> Limite máximo antes de perder a atenção na tarefa. Em conexões móveis congestionadas, páginas construídas com temas genéricos pesados frequentemente rompem a barreira crítica de 3 a 5 segundos apenas para exibir o conteúdo principal (LCP).</li>
+          </ul>
+
+          <p>Além do impacto comercial, a <strong>MDN</strong> e os padrões de acessibilidade <strong>WCAG</strong> destacam um efeito colateral frequentemente ignorado: scripts bloqueadores de INP degradam severamente a navegação por teclado e leitores de tela, prejudicando usuários com deficiência motora ou visual e penalizando indicadores de experiência que sustentam o <a href="/seo.html">SEO técnico</a>.</p>
+
+          <table class="post-table">
+            <thead>
+              <tr>
+                <th>Indicador Técnico</th>
+                <th>Construtores Inchados / Legado</th>
+                <th>Arquitetura Enxuta (Anauê Design)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Meta de INP (Interatividade)</strong></td>
+                <td>Frequentemente acima de 300–500 ms no mobile</td>
+                <td>Abaixo de 200 ms (meta de sensação &le; 100 ms)</td>
+              </tr>
+              <tr>
+                <td><strong>JavaScript na Thread Principal</strong></td>
+                <td>600 KB+ de bundles e dezenas de plugins redundantes</td>
+                <td>HTML semântico, CSS enxuto e JS modular mínimo</td>
+              </tr>
+              <tr>
+                <td><strong>Scripts de Terceiros</strong></td>
+                <td>~20+ tags concorrentes bloqueando o carregamento</td>
+                <td>Rastreamento consolidado e carregamento assíncrono / Server-Side</td>
+              </tr>
+              <tr>
+                <td><strong>Visitas Recorrentes &amp; Rede Instável</strong></td>
+                <td>Recarrega ativos pesados a cada navegação</td>
+                <td>Cache inteligente com Service Workers (padrão PWA)</td>
+              </tr>
+              <tr>
+                <td><strong>Impacto em SEO e Mídia Paga</strong></td>
+                <td>Reprovação no CrUX e maior CPC por baixa qualidade de página</td>
+                <td>Core Web Vitals verdes, maior retenção e melhor Índice de Qualidade</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h2>Como Otimizar o INP na Prática: 4 Ajustes de Engenharia que Destravam o Mobile</h2>
+          <p>Como já detalhamos em nossos artigos sobre <a href="/blog/redesign-sites-corporativos-core-web-vitals-ux-leads.html">redesign orientado a Core Web Vitals</a> e <a href="/blog/pwa-alta-conversao-2026.html">arquitetura de Progressive Web Apps (PWAs)</a>, velocidade real não nasce de um plugin mágico de cache no final do projeto — ela nasce de quatro decisões de engenharia:</p>
+
+          <h3>1. Audite "Long Animation Frames" (LoAF) e Quebre Tarefas Longas</h3>
+          <p>As ferramentas recentes do ecossistema Chrome Developers introduziram a API de <strong>Long Animation Frames (LoAF)</strong>, permitindo identificar exatamente qual script ou manipulador de evento está prendendo a tela por mais de 50 ms após um toque. Ao dividir execuções pesadas e utilizar recursos nativos como `scheduler.yield()`, o navegador devolve o controle da tela ao usuário imediatamente após o clique.</p>
+
+          <h3>2. Corte a Dívida de Terceiros e Adote Server-Side Tracking</h3>
+          <p>Cada widget de chat pesado, pixel duplicado ou script de analytics rodando no navegador do cliente disputa CPU com o botão de compra. Consolidar eventos no servidor (*Server-Side* via Google Tag Manager Server e API de Conversões da Meta) e carregar widgets secundários apenas sob interação reduz drasticamente o bloqueio da thread principal.</p>
+
+          <h3>3. Prefira HTML/CSS Nativo em Vez de Bibliotecas Pesadas de UI</h3>
+          <p>Muitos sites importam centenas de kilobytes de JavaScript apenas para animar um acordeão de FAQ, abrir um menu dropdown ou validar um campo simples. Elementos nativos modernos como `&lt;details&gt;`, transições em CSS puro e validação nativa entregam a mesma fluidez visual com zero custo de processamento pesado.</p>
+
+          <h3>4. Combine Infraestrutura de Borda com Service Workers (MDN)</h3>
+          <p>Conforme a documentação da <strong>MDN Web Docs</strong>, <strong>Service Workers</strong> atuam como um proxy programável entre o navegador e a rede. Ao manter o shell essencial e os estilos críticos em cache local — apoiados por <a href="/hospedagem.html">hospedagem gerenciada NVMe</a> de baixo TTFB —, sua página abre em menos de 1 segundo mesmo em redes móveis oscilantes.</p>
+
+          <h2>Exemplo Prático: Resgate de Performance em Landing Page de Serviços Corporativos</h2>
+          <p>Considere o cenário comum em empresas que chegam à <a href="/criacao-de-sites.html">Anauê Design</a> após investirem em anúncios sem retorno proporcional:</p>
+
+          <ul>
+            <li><strong>Diagnóstico Inicial:</strong> Uma landing page construída em construtor visual genérico pesava 3,4 MB, carregava 19 scripts externos e registrava <strong>INP de 460 ms</strong> e LCP de 4,8 segundos no celular. O botão de WhatsApp demorava para responder e a taxa de rejeição no tráfego pago passava de 68%.</li>
+            <li><strong>Refatoração Enxuta:</strong> Reescrevemos a página em HTML5 semântico, CSS modular leve e JavaScript mínimo sob medida, convertemos todas as imagens para WebP com dimensões explícitas e movemos o rastreamento para eventos leves assíncronos.</li>
+            <li><strong>Resultado em Campo:</strong> O peso total caiu para menos de 450 KB, o LCP baixou para 1,1 segundo e o <strong>INP estabilizou abaixo de 70 ms</strong>. Sem aumentar um real na verba de mídia, a taxa de cliques válidos no formulário e no WhatsApp subiu expressivamente já nas primeiras semanas.</li>
+          </ul>
+
+          <div class="post-alert">
+            <strong>Teste de Bolso em 10 Segundos</strong>
+            Abra o seu site hoje no celular fora do Wi-Fi do escritório e toque rapidamente no menu, nos filtros e no campo de formulário. Se houver qualquer hesitação perceptível acima de 100 ms ou pulo visual na tela enquanto carrega, seu site está perdendo conversões silenciosamente todos os dias.
+          </div>
+
+          <section class="post-faq">
+            <h2>Perguntas Frequentes sobre INP, JavaScript Enxuto e Performance Web (FAQ)</h2>
+            <div class="post-faq__item">
+              <h3>O que é INP (Interaction to Next Paint) e qual o valor ideal para o Google?</h3>
+              <p>INP é o indicador oficial dos Core Web Vitals que mede o tempo entre uma interação do usuário (clique, toque ou tecla) e a resposta visual correspondente na tela. Segundo o CrUX e o Google, o valor ideal deve ser igual ou inferior a 200 milissegundos em pelo menos 75% das visitas reais.</p>
+            </div>
+            <div class="post-faq__item">
+              <h3>Por que tantos sites rápidos no desktop travam quando abertos no celular?</h3>
+              <p>De acordo com o Web Almanac do HTTP Archive, a página mobile mediana carrega cerca de 2,56 MB e 632 KB de JavaScript comprimido, somados a ~21 scripts de terceiros. Smartphones intermediários possuem menor poder de CPU e memória, sofrendo travamentos na thread principal que passam despercebidos em computadores potentes.</p>
+            </div>
+            <div class="post-faq__item">
+              <h3>Como melhorar o INP sem reconstruir todo o site do zero?</h3>
+              <p>É possível reduzir gargalos auditando scripts de terceiros ociosos, migrando tags para Server-Side, adiando widgets não críticos para após a interação inicial e otimizando event handlers lentos identificados via Long Animation Frames (LoAF) e scheduler.yield().</p>
+            </div>
+            <div class="post-faq__item">
+              <h3>Qual o papel dos Service Workers e da arquitetura PWA na velocidade percebida?</h3>
+              <p>Service Workers (documentados pela MDN) armazenam recursos estruturais localmente no navegador e servem visitas recorrentes quase instantaneamente, mantendo a experiência abaixo do limiar de 1 segundo apontado pelo Nielsen Norman Group para não quebrar o fluxo cognitivo do visitante.</p>
+            </div>
+          </section>
+
+          <div class="post-cta">
+            <h3>Seu site corporativo está lento no celular e desperdiçando cliques de anúncios e SEO?</h3>
+            <p>A equipe da <a href="/quem-somos.html" style="color:inherit;text-decoration:underline">Anauê Design</a> desenvolve sites e Progressive Web Apps sob medida com código limpo, Core Web Vitals verdes no CrUX e foco total em conversão.</p>
+            <a class="btn-cta" href="https://wa.me/5585996277707?text=Ol%C3%A1!%20Li%20o%20artigo%20sobre%20INP%20e%20JavaScript%20Enxuto%20e%20quero%20avaliar%20a%20performance%20do%20meu%20site." target="_blank" rel="noopener noreferrer nofollow">
+              <span>Solicitar Auditoria de Performance no WhatsApp</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <div class="post-back">
+          <a class="btn btn--outline" href="/blog.html">← Voltar para todos os artigos</a>
+          <a class="btn btn--primary" href="/#diagnostico">Fazer diagnóstico rápido</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="/assets/images/logo-anaue-design-marketing-ia-negativo.png" alt="Anauê Design" width="131" height="45">
+          <p>Agência de marketing digital, engenharia web, inteligência artificial, SEO/GEO e hospedagem gerenciada em Fortaleza — atendimento Brasil e exterior.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Soluções</h4>
+          <a href="/criacao-de-sites.html">Criação de Sites &amp; PWA</a>
+          <a href="/inteligencia-artificial.html">IA &amp; Automação</a>
+          <a href="/marketing-digital.html">Marketing &amp; Tráfego</a>
+          <a href="/seo.html">SEO &amp; GEO</a>
+          <a href="/customizacao-moodle.html">Customização Moodle</a>
+          <a href="/hospedagem.html">Hospedagem Gerenciada</a>
+        </div>
+        <div class="footer__col">
+          <h4>Institucional</h4>
+          <a href="/quem-somos.html">Quem Somos</a>
+          <a href="/blog.html">Blog Editorial</a>
+          <a href="/ria360/">RIA360</a>
+          <a href="/politica-de-privacidade.html">Política de Privacidade</a>
+        </div>
+        <div class="footer__col">
+          <h4>Contato direto</h4>
+          <a href="https://wa.me/5585996277707" target="_blank" rel="noopener noreferrer nofollow">+55 (85) 99627-7707</a>
+          <a href="mailto:contato@anauedesign.com.br">contato@anauedesign.com.br</a>
+          <span>Rua Sapiranga, Fortaleza - CE</span>
+          <span>Seg–Sex · 08h às 18h</span>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Anauê Design · CNPJ 42.185.093/0001-00</span>
+        <span>Feito com cuidado em Fortaleza</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="fab-wa" href="https://wa.me/5585996277707?text=Ol%C3%A1!%20Vim%20pelo%20blog%20da%20Anau%C3%AA%20Design" target="_blank" rel="noopener noreferrer nofollow" aria-label="Falar pelo WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.7-1.7-.9-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3 4.8 4.2 1.7.7 2.3.8 3.1.7.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5c1.5.8 3.2 1.2 5 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+  </a>
+
+  <script src="/assets/js/v3.js?v=2"></script>
+</body>
+</html>
